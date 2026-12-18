@@ -20,7 +20,7 @@ DSP s'installe comme une application, avec son icône, et fonctionne ensuite hor
 - **Bilan de consommation** : appareils, puissances, horaires, mois d'utilisation.
 - **Équipements** : technologies de modules (PERC, TOPCon, bifacial, HJT, CdTe…), batteries lithium ou plomb, parcs 48 V ou haute tension, onduleurs.
 - **Dimensionnement** : champ, câblage des chaînes (IEC 62548), batterie, onduleur, câbles et protections, avec le détail des formules.
-- **Simulation des 8 760 heures** : production, état de charge de la batterie, énergie prise au réseau, durée de vie de la batterie.
+- **Simulation des 8 760 heures** : production, état de charge de la batterie, énergie prise au réseau, durée de vie de la batterie. Chaque appareil a ses heures, ses mois et ses jours de la semaine d'utilisation ; le rendement de l'onduleur varie avec la charge (courbe comme dans PVsyst).
 - **Budget et rentabilité** : prix du marché de Dakar, grille tarifaire Senelec (CRSE 2026), retour sur investissement, coût actualisé du kWh.
 - **Champ en 3D**, analyse multicritère, graphiques et rapports PDF ou Word.
 - Interface en français et en anglais.
