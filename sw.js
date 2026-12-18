@@ -1,5 +1,5 @@
 // DSP – service worker : met la plateforme en cache pour l'utiliser hors connexion.
-const CACHE = 'dsp-v9';
+const CACHE = 'dsp-v10';
 const CORE = [
   './',
   './index.html',
@@ -30,6 +30,8 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Données météo et relief : toujours le réseau, jamais le cache.
+  if (/open-meteo\.com$|larc\.nasa\.gov$|jrc\.ec\.europa\.eu$/.test(url.hostname)) return;
   // Page de la plateforme : le réseau d'abord (pour avoir la dernière version), le cache si hors connexion.
   if (req.mode === 'navigate' || (url.origin === location.origin && url.pathname.endsWith('.html'))) {
     e.respondWith(
