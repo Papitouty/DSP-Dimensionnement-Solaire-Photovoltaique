@@ -1,5 +1,5 @@
 // DSP – service worker : met la plateforme en cache pour l'utiliser hors connexion.
-const CACHE = 'dsp-v4';
+const CACHE = 'dsp-v5';
 const CORE = [
   './',
   './index.html',
