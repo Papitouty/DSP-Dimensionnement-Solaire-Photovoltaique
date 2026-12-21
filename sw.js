@@ -1,9 +1,10 @@
 // DSP – service worker : met la plateforme en cache pour l'utiliser hors connexion.
-const CACHE = 'dsp-v34';
+const CACHE = 'dsp-v35';
 const CORE = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './catalogue.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js',
